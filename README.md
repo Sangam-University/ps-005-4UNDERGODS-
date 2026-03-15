@@ -47,7 +47,7 @@ Open: **http://localhost:3000**
 ---
 
 ## 🚀 Vercel Deployment (Monorepo)
-
+ Open On vercel :https://su-hackathon-2026.vercel.app/
 To deploy the Frontend and Backend to Vercel:
 
 1.  **Connect your GitHub Repo** to a new project in Vercel.
